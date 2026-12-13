@@ -1,0 +1,21 @@
+# Compiled binaries
+test
+bench
+rel
+deb
+
+# Object files & static libraries
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# Debug symbols & sanitizer logs
+*.dSYM/
+*.out
+
+# Editor / OS clutter
+.vscode/
+.idea/
+.DS_Store

@@ -19,6 +19,23 @@ Compile with `-lm`:
 gcc main.c -o main -lm
 ```
 
+## Examples
+
+Runnable examples live in `examples/`:
+
+* `examples/xor.c` — Trains a `{2 -> 7 -> 1}` MLP on the XOR truth table using `tanh` activations and SGD.
+* `examples/sqrt.c` — Approximates $\sqrt{x}$ across $x \in [0, 99]$ with a `{1 -> 16 -> 16 -> 1}` MLP using mini-batch shuffling and RMSProp-style running squared-gradient scaling.
+
+Build and run an example from the repository root:
+
+```sh
+gcc -std=c11 -O3 examples/xor.c -o examples/xor -lm
+./examples/xor
+
+gcc -std=c11 -O3 examples/sqrt.c -o examples/sqrt -lm
+./examples/sqrt
+```
+
 ## Notes
 
 * Single-header (`minigrad.h`) with a simple `Tape` + `Mlp` setup.
